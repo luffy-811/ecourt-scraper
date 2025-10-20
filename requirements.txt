@@ -1,0 +1,19 @@
+# Core dependencies
+requests>=2.31.0
+Pillow>=10.0.0
+
+# Browser Automation (REQUIRED for bypassing API restrictions)
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+
+# PDF generation (choose one or install all for best compatibility)
+# Option 1: WeasyPrint (requires GTK on Windows)
+weasyprint>=60.0
+
+# Option 2: pdfkit (requires wkhtmltopdf installation)
+pdfkit>=1.0.0
+
+# Option 3: ReportLab (no external dependencies)
+reportlab>=4.0.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
